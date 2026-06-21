@@ -1,0 +1,16 @@
+* {
+    box-sizing: border-box;
+    background-color: white;
+    color: black;
+}
+
+header {
+    color: black;
+}
+
+.nav-link {
+    color: black;
+    align-items: center;
+    padding: 50px;
+    line-height: 1.2;
+}
